@@ -1,0 +1,14 @@
+DOCUMENT_ID: LEG-INC-2026-09
+COMPANY: XYZ Industries Limited
+DOC_TYPE: legal
+INCIDENT_DATE: 2026-09-12
+TITLE: Legal Incident Report - Q3 Vendor S3 Bucket Misconfiguration
+
+1. Incident Overview
+On September 12, 2026, XYZ Industries Limited's automated security scanner detected that a third-party analytics vendor (NovaMetrics Corp.) had left a staging cloud storage bucket publicly readable for approximately 14 hours. The bucket contained 1,240 anonymized sales records and 38 internal vendor billing IDs. No customer passwords or payment card details were exposed.
+
+2. Contract Violation and Legal Action
+Under Section 2 of the Cloud Data Vendor SLA (LEG-SLA-202), NovaMetrics failed to meet the 15-minute Severity 1 response requirement (actual response was 2 hours and 10 minutes). Legal Counsel issued a Formal Breach Notice on September 14, 2026, invoking the USD 50,000 liquidated damages clause and suspending API access until a third-party penetration test was passed.
+
+3. Resolution
+NovaMetrics revoked public access within 30 minutes of notification, paid the USD 50,000 settlement in October 2026, and completed remediation audits by November 5, 2026.

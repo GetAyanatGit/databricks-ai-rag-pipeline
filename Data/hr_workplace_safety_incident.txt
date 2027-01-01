@@ -1,0 +1,14 @@
+DOCUMENT_ID: HR-INC-2026-04
+COMPANY: XYZ Industries Limited
+DOC_TYPE: hr
+INCIDENT_DATE: 2026-07-18
+TITLE: Incident Report - Warehouse B Cooling Failure & Evacuation
+
+1. Incident Summary
+On July 18, 2026, at 14:15 IST, the primary HVAC cooling unit in Warehouse B (Pune Logistics Hub) failed due to a capacitor short circuit. Indoor ambient temperatures rose to 41 degrees Celsius within 90 minutes, triggering an automated safety evacuation alert at 15:45 IST.
+
+2. Impact
+All 38 on-site staff evacuated safely within 12 minutes. Zero injuries were reported. Operations were paused for 6 hours while emergency backup chillers were deployed from Warehouse A. Estimated shipment delay affected 14 regional retail orders.
+
+3. Root Cause and Preventive Action
+Investigation revealed that the quarterly preventive maintenance inspection scheduled for June 2026 had been deferred by 4 weeks due to vendor technician shortages. Effective August 2026, HR and Facilities mandated dual-vendor maintenance SLAs and monthly thermal sensor audits.

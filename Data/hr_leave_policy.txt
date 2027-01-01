@@ -1,0 +1,17 @@
+DOCUMENT_ID: HR-POL-001
+COMPANY: XYZ Industries Limited
+DOC_TYPE: hr
+EFFECTIVE_DATE: 2026-04-01
+TITLE: Annual Leave and Time-Off Policy
+
+1. Annual Paid Leave
+Full-time employees at XYZ Industries Limited are entitled to 24 days of paid annual leave per calendar year, accrued at 2 days per month. Up to 10 unused days may be carried forward into the next calendar year. Carry-forward days exceeding 10 are automatically encashed at base daily salary in the March payroll cycle.
+
+2. Sick and Medical Leave
+Employees receive 12 days of paid sick leave annually. Medical absences exceeding 3 consecutive working days require a registered physician's certificate uploaded to the HR Portal within 48 hours of returning to work.
+
+3. Emergency and Bereavement Leave
+Up to 5 days of paid bereavement leave is granted for immediate family members (spouse, parents, siblings, children). Approval is handled directly by the employee's reporting manager.
+
+4. Notice Period and Leave Usage
+During an employee's resignation notice period, planned annual leave is generally not permitted except for verified medical emergencies. Unused accrued leave balances are settled during the final F&F (Full and Final) payout within 45 days of the last working day.

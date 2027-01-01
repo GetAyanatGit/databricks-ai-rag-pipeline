@@ -1,0 +1,17 @@
+DOCUMENT_ID: LEG-NDA-101
+COMPANY: XYZ Industries Limited
+DOC_TYPE: legal
+EFFECTIVE_DATE: 2026-02-01
+TITLE: Mutual Non-Disclosure Agreement (Standard Template)
+
+1. Definition of Confidential Information
+Confidential Information includes all non-public technical data, source code, trade secrets, customer lists, financial forecasts, and pricing schedules disclosed by either Party in written, electronic, or oral form.
+
+2. Confidentiality Obligations
+The Receiving Party shall protect Confidential Information using at least the same degree of care it uses for its own confidential material, and in no event less than reasonable care. Access is restricted strictly to employees and contractors with a verified need-to-know who are bound by written confidentiality obligations.
+
+3. Duration and Survival
+Confidentiality obligations remain in effect for 5 years from the date of disclosure. For trade secrets, obligations survive indefinitely for as long as the information remains a trade secret under applicable law.
+
+4. Return or Destruction
+Within 15 business days of a written request by the Disclosing Party, the Receiving Party must permanently delete or return all copies of Confidential Information and provide written certification of destruction.

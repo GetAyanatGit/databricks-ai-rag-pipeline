@@ -1,0 +1,16 @@
+DOCUMENT_ID: LEG-SLA-202
+COMPANY: XYZ Industries Limited
+DOC_TYPE: legal
+EFFECTIVE_DATE: 2026-03-01
+TITLE: Cloud Data Vendor Service Level Agreement (SLA)
+
+1. Uptime Commitment
+The Vendor guarantees 99.95% monthly uptime for all production data ingestion and API services hosted for XYZ Industries Limited. Scheduled maintenance windows must be notified at least 72 hours in advance and conducted between 01:00 and 04:00 IST on Sundays.
+
+2. Incident Response Times
+- Severity 1 (Critical Outage / Data Exposure): Initial response within 15 minutes; resolution target 4 hours.
+- Severity 2 (Degraded Performance): Initial response within 1 hour; resolution target 12 hours.
+- Severity 3 (Minor Issue): Initial response within 8 business hours.
+
+3. Service Credits and Penalties
+If monthly uptime drops below 99.95% but stays at or above 99.50%, the Vendor issues a 10% service credit on the monthly invoice. If uptime drops below 99.50%, the credit increases to 25%. For any verified data breach caused by Vendor negligence, a liquidated damages penalty of USD 50,000 applies immediately, plus remediation costs.

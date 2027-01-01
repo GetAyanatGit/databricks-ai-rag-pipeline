@@ -1,0 +1,17 @@
+DOCUMENT_ID: HR-POL-002
+COMPANY: XYZ Industries Limited
+DOC_TYPE: hr
+EFFECTIVE_DATE: 2026-01-15
+TITLE: Core Business Principles and Code of Conduct
+
+1. Integrity and Zero Tolerance
+XYZ Industries Limited operates on three core principles: Transparency First, Customer Trust, and Accountable Ownership. Employees must not accept gifts, hospitality, or payments exceeding INR 2,500 (or USD 30) from any vendor, contractor, or client without written approval from the Ethics Committee.
+
+2. Conflict of Interest
+All employees must disclose any outside consulting work, board memberships, or financial interests in competing firms within 15 days of joining or acquiring such interest. Failure to disclose may result in disciplinary action up to termination.
+
+3. Data Handling Ethics
+Internal customer records, pricing models, and architecture blueprints are classified as Confidential. Employees are strictly prohibited from uploading Confidential company data to unapproved personal cloud drives or public generative AI tools.
+
+4. Whistleblower Protection
+Employees who report suspected fraud, bribery, or safety violations in good faith via the anonymous Ethics Hotline (ethics@xyz-industries.example) are protected against retaliation.
