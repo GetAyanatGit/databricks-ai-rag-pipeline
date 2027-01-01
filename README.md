@@ -8,7 +8,7 @@ A production-style Retrieval-Augmented Generation (RAG) pipeline built on **Data
 
 ## Architecture Overview
 
-![End-to-End Cloud RAG Pipeline in Databricks](Assets/rag_architecture.png)
+![End-to-End Cloud RAG Pipeline in Databricks](Assets/Flow_diagram.png)
 
 ---
 
